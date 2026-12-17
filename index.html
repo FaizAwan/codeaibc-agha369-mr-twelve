@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mr. Twelve — Appliances & Scooties, Cash or 12 Instalments</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<div class="shell">
+  <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+    <div class="brand">
+      <img src="images/logo.png" alt="Mr. Twelve logo" class="brand-logo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+      <span class="brand-mark" style="display:none" aria-hidden="true">12</span>
+      <div class="brand-text">
+        <strong>Mr. Twelve</strong>
+        <small>Cash or 12 instalments</small>
+      </div>
+    </div>
+    <nav class="nav">
+      <button class="nav-link active" data-page="dashboard">Dashboard</button>
+      <button class="nav-link" data-page="customers">Customers</button>
+      <button class="nav-link" data-page="inventory">Inventory</button>
+      <button class="nav-link" data-page="reports">Monthly report</button>
+    </nav>
+    <div class="sidebar-foot">
+      <button class="btn btn-ghost btn-block" id="seedBtn">Load demo data</button>
+      <button class="btn btn-danger btn-block" id="wipeBtn">Clear all data</button>
+    </div>
+  </aside>
+
+  <div class="content">
+    <header class="topbar">
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <h1 id="pageTitle">Dashboard</h1>
+    </header>
+    <main id="main" class="main"></main>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="modalBackdrop" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-head">
+      <h2 id="modalTitle">Edit</h2>
+      <button class="icon-btn" id="modalClose" aria-label="Close dialog">✕</button>
+    </div>
+    <form id="modalForm" class="modal-body"></form>
+  </div>
+</div>
+
+<div class="toast-wrap" id="toasts" aria-live="polite"></div>
+
+<script src="js/store.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
